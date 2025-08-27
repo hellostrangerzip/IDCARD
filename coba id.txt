@@ -1,0 +1,78 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ID Card Lucu</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #fce1ec, #ffe4f3);
+      margin: 0;
+    }
+    .card {
+      background: white;
+      width: 320px;
+      padding: 25px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease-in-out;
+    }
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #ffb6d9;
+    }
+    h2 {
+      margin: 10px 0 5px;
+      font-size: 1.6em;
+      color: #333;
+    }
+    p {
+      color: #666;
+      margin: 5px 0;
+      font-size: 0.95em;
+    }
+    .tag {
+      background: #ffe0ef;
+      display: inline-block;
+      padding: 5px 12px;
+      margin: 8px 5px;
+      border-radius: 12px;
+      font-size: 0.85em;
+      color: #d63384;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Ganti link foto di bawah dengan foto kamu -->
+    <img src="https://i.imgur.com/8Km9tLL.png" alt="Foto Profil">
+    
+    <!-- Ganti teks sesuai keinginan -->
+    <h2>Nama Kamu</h2>
+    <p>Dreamer ✨ | Pink Lover 🌸</p>
+    <p>"Always chasing dreams under the stars 🌙"</p>
+    
+    <!-- Tambahin tag hobby/interest -->
+    <div>
+      <span class="tag">📚 Reader</span>
+      <span class="tag">🎶 Music</span>
+      <span class="tag">🍓 Sweet Tooth</span>
+    </div>
+  </div>
+</body>
+</html>
